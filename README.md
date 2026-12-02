@@ -18,13 +18,12 @@ VGN33 est le véhicule prévu pour financer le développement de VEGA SPACE AI. 
 | Brûlage | oui |
 | Émission supplémentaire | non |
 | Destinataire au déploiement | `0xF36d6a96392706B71267e46325853988AddDC4ca` (toute la quantité) |
-| Prix de référence | 0,02 € par jeton (prix de vente prévu, **pas** une promesse de peg ni de rachat) |
 | Société émettrice | Cyber Pléiade OÜ (Estonie) |
 | Source vérifiée | [Sourcify — correspondance exacte](https://repo.sourcify.dev/1/0xBB5B9f22390136cFE981E9a46a82BEef24A0F875) |
 
 Page d’ajout à MetaMask (logo inclus) : [vgn33-deploy.vercel.app/ajouter](https://vgn33-deploy.vercel.app/ajouter).
 
-Présentation : [vegaspaceai.com/vgn33](https://vegaspaceai.com/vgn33/).  
+Site officiel : [https://vegaspaceai.com/vgn33](https://vegaspaceai.com/vgn33/).  
 Investissement (ouverture prochaine) : [vegaspaceai.com/investissement](https://vegaspaceai.com/investissement/).
 
 ## Répartition prévue

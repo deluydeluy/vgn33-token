@@ -15,8 +15,8 @@ VGN33
 **Decimals**  
 18
 
-**Official Website URL**  
-https://vegaspaceai.com/vgn33/
+**Official Site / site web**  
+https://vegaspaceai.com/vgn33
 
 **Official Email Address**  
 (utiliser l’e-mail public de Cyber Pléiade déjà en service ; n’en invente pas un nouveau)
@@ -27,17 +27,17 @@ Vega Nikola 33 (VGN33) est le jeton utilitaire de l’écosystème VEGA SPACE AI
 
 Contrat sur Ethereum (mainnet) : 0xBB5B9f22390136cFE981E9a46a82BEef24A0F875 (bloc 26 545 481, 2 décembre 2026). Quantité fixe de 150 000 000 jetons, 18 décimales, brûlage possible, aucune émission supplémentaire. Toute la quantité a été attribuée au déploiement au portefeuille 0xF36d6a96392706B71267e46325853988AddDC4ca.
 
-Prix de référence : 0,02 € par VGN33. Les jetons ne sont pas encore proposés à la vente.
+Les jetons ne sont pas encore proposés à la vente.
 
 Le VGN33 ne constitue pas une part du capital de la société et ne donne droit à aucun dividende. Aucune promesse de rendement.
 
-Site : https://vegaspaceai.com/vgn33/  
+Site officiel : https://vegaspaceai.com/vgn33  
 Source vérifiée (Sourcify, correspondance exacte) : https://repo.sourcify.dev/1/0xBB5B9f22390136cFE981E9a46a82BEef24A0F875
 
 **Linked Web / Blog / Social** (si le formulaire le demande)
 
 - Site officiel : https://vegaspaceai.com/
-- Page du jeton : https://vegaspaceai.com/vgn33/
+- Page du jeton : https://vegaspaceai.com/vgn33
 - Ajout à MetaMask : https://vgn33-deploy.vercel.app/ajouter
 - Code source : https://github.com/deluydeluy/vgn33-token
 - Héphaïstos : https://hephaistos-vega-space-ai.vercel.app
