@@ -1,6 +1,6 @@
 # Vega Nikola 33 (VGN33)
 
-Jeton du projet **VEGA SPACE AI** ([vegaspaceai.com](https://vegaspaceai.com)), pôle d’intelligence artificielle de **Cyber Pléiade OÜ (Estonie)**.
+Jeton du projet **VEGA SPACE AI** ([vegaspaceai.com](https://vegaspaceai.com)), pôle d’intelligence artificielle ancré en **Estonie et aux États-Unis**.
 
 VGN33 est le véhicule prévu pour financer le développement de VEGA SPACE AI. Ce n’est pas une part du capital de la société et il ne donne droit à aucun dividende. Aucune promesse de rendement. Les jetons ne sont pas encore proposés à la vente.
 
@@ -18,8 +18,8 @@ VGN33 est le véhicule prévu pour financer le développement de VEGA SPACE AI. 
 | Brûlage | oui |
 | Émission supplémentaire | non |
 | Destinataire au déploiement | `0xF36d6a96392706B71267e46325853988AddDC4ca` (toute la quantité) |
-| Société émettrice | Cyber Pléiade OÜ (Estonie) |
-| Source vérifiée | [Sourcify — correspondance exacte](https://repo.sourcify.dev/1/0xBB5B9f22390136cFE981E9a46a82BEef24A0F875) |
+| Émetteur | VEGA SPACE AI — Estonie / États-Unis |
+| Source vérifiée | [Etherscan — Source Code Verified, Exact Match](https://etherscan.io/address/0xBB5B9f22390136cFE981E9a46a82BEef24A0F875#code) · [Sourcify — correspondance exacte](https://repo.sourcify.dev/1/0xBB5B9f22390136cFE981E9a46a82BEef24A0F875) |
 
 Page d’ajout à MetaMask (logo inclus) : [vgn33-deploy.vercel.app/ajouter](https://vgn33-deploy.vercel.app/ajouter).
 
@@ -41,23 +41,40 @@ Cette répartition est prévue et susceptible d’évoluer. Elle n’est publié
 
 ## Un projet de technologie, autour de l’intelligence artificielle
 
-Équipe : **Dr Stéphane Deluy de Ganay**, fondateur, et l’équipe d’employés IA de Staff IA 2035. Aucun autre membre humain n’est ajouté ici.
+### Fondateur & Équipe
+
+- **Fondateur : Dr. Stéphane D. de Ganay** — [profil LinkedIn](https://www.linkedin.com/in/dr-st%C3%A9phane-deluy-de-ganay-0a1a23317)
+  - Ingénieur géologue
+  - Minéralogiste / Micro-minéralogie
+  - Métallogénie des éléments rares
+  - Métallogénie des radionucléides
+  - Métallogenèse des civilisations anciennes
+  - Chercheur en Risques Majeurs
+- **Équipe** : le fondateur et l’équipe d’employés IA de Staff IA 2035.
 
 ### Ce qui existe déjà (faits vérifiables)
 
 - **Plateforme VEGA SPACE AI** — [vegaspaceai.com](https://vegaspaceai.com) : laboratoire expérimental et pôle de démonstration en intelligence artificielle.
 - **Héphaïstos** — en ligne depuis le 1er décembre 2026, [hephaistos-vega-space-ai.vercel.app](https://hephaistos-vega-space-ai.vercel.app) et [fiche sur le site](https://vegaspaceai.com/projets/hephaistos/). Chiffres publiés sur la page du projet : 509 932 sites miniers de sources officielles, test à l’aveugle avec une AUC de 0,716 en Espagne et au Portugal, connexion réelle à Sentinel-2 et Landsat (modèle de fondation Prithvi-EO-2.0).
 - **Staff IA 2035** — [staff-ia-2035-site.vercel.app](https://staff-ia-2035-site.vercel.app) : application d’employés IA, avec un salon d’activité visible. Parmi les métiers présentés sur le site : Auguste (directeur), Clémence (secrétaire), un commercial, Octave (trader), et d’autres agents spécialisés (rédactrice, comptable en lecture seule, juriste, etc.). Rien ne sort sans validation humaine, d’après le site.
-- **VGN33** — créé le 2 décembre 2026 sur Ethereum, source vérifiée sur Sourcify (correspondance exacte du bytecode de création et d’exécution).
+- **VGN33** — créé le 2 décembre 2026 sur Ethereum, code source du contrat vérifié directement sur [Etherscan (Exact Match)](https://etherscan.io/address/0xBB5B9f22390136cFE981E9a46a82BEef24A0F875#code) et sur [Sourcify](https://repo.sourcify.dev/1/0xBB5B9f22390136cFE981E9a46a82BEef24A0F875) (correspondance exacte).
+- **Cassandre** — en ligne, [cassandre-vega-space-ai.vercel.app](https://cassandre-vega-space-ai.vercel.app) : jumeau numérique des catastrophes en cascade.
+- **Séléné Minéralis** — en ligne, [selene-mineralis-vega-space-ai.vercel.app](https://selene-mineralis-vega-space-ai.vercel.app) : l’IA minéralogiste de la Lune et des astéroïdes.
 
 ### Feuille de route
 
-- **Fait** : plateforme VEGA SPACE AI ; Héphaïstos (1er décembre 2026) ; création de VGN33 (2 décembre 2026).
-- **Prévu** : construction de Cassandre et de Séléné Minéralis, prévue pour début décembre 2026 ; fiche d’information Etherscan ; livre blanc MiCA avant toute vente ; ouverture des achats ultérieurement.
+- **Fait** : plateforme VEGA SPACE AI ; Héphaïstos (1er décembre 2026) ; création de VGN33 (2 décembre 2026) ; Cassandre et Séléné Minéralis en ligne.
+- **Prévu** : fiche d’information Etherscan ; livre blanc MiCA avant toute vente ; ouverture des achats ultérieurement.
 
 ## Logo
 
-Fichiers dans `logo/` : `vgn33_logo_256.png` (256×256, pour les portefeuilles et Etherscan), `vgn33_logo_512.jpg`, `vgn33_logo.jpg`.
+Logo officiel détouré, PNG à fond transparent :
+
+- 64×64 (format PNG demandé par Etherscan) : [https://vegaspaceai.com/assets/img/vgn33-logo-64.png](https://vegaspaceai.com/assets/img/vgn33-logo-64.png)
+- 32×32 : [https://vegaspaceai.com/assets/img/vgn33-logo-32.png](https://vegaspaceai.com/assets/img/vgn33-logo-32.png)
+- 512×512 : [https://vegaspaceai.com/assets/img/vgn33-logo-512-transparent.png](https://vegaspaceai.com/assets/img/vgn33-logo-512-transparent.png)
+
+Autres fichiers dans `logo/` : `vgn33_logo_256.png` (256×256), `vgn33_logo_512.jpg`, `vgn33_logo.jpg`.
 
 ### Affichage du logo (feuille de route)
 
