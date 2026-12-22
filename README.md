@@ -26,6 +26,8 @@ Page d’ajout à MetaMask (logo inclus) : [vgn33-deploy.vercel.app/ajouter](htt
 Site officiel : [https://vegaspaceai.com/vgn33](https://vegaspaceai.com/vgn33/).  
 Investissement (ouverture prochaine) : [vegaspaceai.com/investissement](https://vegaspaceai.com/investissement/).
 
+Whitepaper technique (EN, PDF) : [https://vegaspaceai.com/vgn33-whitepaper.pdf](https://vegaspaceai.com/vgn33-whitepaper.pdf)
+
 ## Répartition prévue
 
 Toute la quantité est d’abord sur le portefeuille indiqué ci-dessus. La répartition se fait ensuite par transferts (et, pour l’équipe, vers un contrat de vesting, durée encore à confirmer) :
@@ -70,6 +72,7 @@ Cette répartition est prévue et susceptible d’évoluer. Elle n’est publié
 
 Logo officiel détouré, PNG à fond transparent :
 
+- SVG vectoriel 32×32 (format demandé par Etherscan) : [https://vegaspaceai.com/assets/img/vgn33-logo-32.svg](https://vegaspaceai.com/assets/img/vgn33-logo-32.svg) — aussi dans ce dépôt : [`logo/vgn33-logo-32.svg`](logo/vgn33-logo-32.svg)
 - 64×64 (format PNG demandé par Etherscan) : [https://vegaspaceai.com/assets/img/vgn33-logo-64.png](https://vegaspaceai.com/assets/img/vgn33-logo-64.png)
 - 32×32 : [https://vegaspaceai.com/assets/img/vgn33-logo-32.png](https://vegaspaceai.com/assets/img/vgn33-logo-32.png)
 - 512×512 : [https://vegaspaceai.com/assets/img/vgn33-logo-512-transparent.png](https://vegaspaceai.com/assets/img/vgn33-logo-512-transparent.png)
